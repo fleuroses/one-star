@@ -206,7 +206,7 @@ footer p{margin:5px auto;max-width:62em}
 <footer>
   <p>모든 그림과 소리는 Three.js 셰이더와 Web Audio로 직접 만들었어요. 외부 이미지, 3D 모델, 음원 파일은 쓰지 않았어요. 엔딩의 오르골 선율은 「고요한 밤」(1818, 저작권 만료)이에요.</p>
   <p>지구의 대륙 모양은 Natural Earth(퍼블릭 도메인) 데이터, 도시 불빛의 위치는 연출을 위한 어림이에요. 아무것도 저장하거나 전송하지 않아요.</p>
-  <p>Three.js (MIT License) · 글꼴 Gowun Batang, Gowun Dodum (SIL Open Font License 1.1) · 제작 <span>이름</span> · 2026</p>
+  <p>Three.js (MIT License) · 글꼴 Gowun Batang, Gowun Dodum (SIL Open Font License 1.1) · 제작 <a href="https://github.com/fleuroses" style="color:inherit">fleuroses</a> · Parallax 제1회 해커톤 「랜딩톤」 출품작 · 2026</p>
 </footer>
 
 <script>
@@ -1156,6 +1156,7 @@ function buildCredits() {
   roll.innerHTML = '';
   const add = (tag, cls, text) => { const el = document.createElement(tag); if (cls) el.className = cls; if (text !== undefined) el.textContent = text; el.classList.add('x'); roll.append(el); io.observe(el); return el; };
   add('div', 't', '하나의 별');
+  add('h3', '', '만든 사람'); { const r = add('div', 'ln'); const s1 = document.createElement('span'); s1.textContent = '기획 · 연출 · 개발'; const s2 = document.createElement('span'); s2.textContent = 'fleuroses'; r.append(s1, s2); }
   for (const [h, rows] of CRED.concat([['나의 2026', mine.length ? mine : [['열두 달', '여기까지 온 나']]]])) { add('h3', '', h); for (const [a, b] of rows) { const r = add('div', 'ln'); const s1 = document.createElement('span'); s1.textContent = a; const s2 = document.createElement('span'); s2.textContent = b; r.append(s1, s2); } }
   add('p', 'and', '그리고,'); add('p', 'you', '당신'); add('p', 'mc2', 'MERRY CHRISTMAS · 2026');
 }

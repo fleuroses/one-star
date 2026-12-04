@@ -31,7 +31,7 @@
 | | |
 |---|---|
 | **형태** | 스크롤 기반 3D 인터랙티브 랜딩 페이지 (1페이지) |
-| **제작** | 1인 · 기획 / 연출 / 개발 |
+| **제작** | [fleuroses](https://github.com/fleuroses) (1인 · 기획 / 연출 / 개발) |
 | **출품** | Parallax 제1회 해커톤 「랜딩톤」 (2026년 12월) |
 | **기술** | Three.js r149, 직접 작성한 GLSL 셰이더, Web Audio API, Canvas 2D |
 | **특징** | 외부 이미지·3D 모델·음원 파일 0개, 빌드 없이 HTML 파일 하나로 동작 |
@@ -155,6 +155,7 @@ open index.html
 
 ## 크레딧
 
+- **기획 · 연출 · 개발: [fleuroses](https://github.com/fleuroses)**
 - [Three.js](https://threejs.org/) — MIT License
 - 지구 대륙 모양: [Natural Earth](https://www.naturalearthdata.com/) (퍼블릭 도메인), [world-atlas](https://github.com/topojson/world-atlas) 경유
 - 글꼴: Gowun Batang, Gowun Dodum — SIL Open Font License 1.1
